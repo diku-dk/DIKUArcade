@@ -52,5 +52,3 @@ Simon Surland Andersen<br>
 Mads Obitsoe<br>
 Benjamin Kanding<br>
 _(your name here... ?)_
-
-test
